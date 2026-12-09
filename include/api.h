@@ -44,7 +44,7 @@
 #include "pros/device.h"
 #include "pros/distance.h"
 #include "pros/error.h"
-#include "pros/ext_adi.h"
+#include "pros/adi.h"
 #include "pros/gps.h"
 #include "pros/imu.h"
 #include "pros/link.h"

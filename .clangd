@@ -1,0 +1,7 @@
+CompileFlags:
+  Add: [-I/home/mason/Projects/tvcode/include, -isystem/usr/include, -isystem/usr/include/c++/16]
+Diagnostics:
+    UnusedIncludes: None
+    MissingIncludes: None
+    Includes:
+      IgnoreHeader: x\.h

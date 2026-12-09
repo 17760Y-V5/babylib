@@ -8,7 +8,7 @@
  * This file should not be modified by users, since it gets replaced whenever
  * a kernel upgrade occurs.
  *
- * \copyright Copyright (c) 2017-2024, Purdue University ACM SIGBots.
+ * \copyright Copyright (c) 2017-2026, Purdue University ACM SIGBots.
  * All rights reserved.
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
@@ -44,7 +44,7 @@
 #include "pros/device.h"
 #include "pros/distance.h"
 #include "pros/error.h"
-#include "pros/adi.h"
+#include "pros/ext_adi.h"
 #include "pros/gps.h"
 #include "pros/imu.h"
 #include "pros/link.h"
